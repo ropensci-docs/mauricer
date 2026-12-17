@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "4478aea0a11f10f35b51a2c5e04a89366f14103c",
+    "author": "Claude <noreply@anthropic.com>",
+    "time": "2026-12-17T18:37:45Z",
+    "files": 2,
+    "merge": false,
+    "message": "Add a hexagon logo\n\nThe logo is at man/figures/logo.svg, as is standard for R packages,\nand is shown in the README.\n\nCo-Authored-By: Claude <noreply@anthropic.com>\n"
+  },
+  "repo": "https://github.com/ropensci/mauricer",
+  "pkg": "mauricer",
+  "time": "2026-12-17T20:11:23Z"
+}

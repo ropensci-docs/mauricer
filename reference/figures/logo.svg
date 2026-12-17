@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Logo of the mauricer R package: a hexagon sticker, 43.9 x 50.8 mm -->
+<svg xmlns="http://www.w3.org/2000/svg" width="518.6" height="600" viewBox="0 0 518.6 600">
+  <title>mauricer</title>
+  <!-- Hexagon with border -->
+  <polygon points="259.3,6 513.4,153 513.4,447 259.3,594 5.2,447 5.2,153"
+           fill="#00695c" stroke="#ffb74d" stroke-width="12" stroke-linejoin="round"/>
+
+  <!-- Manage the BEAST2 packages: a stack of package boxes -->
+  <g stroke="#2b2b2b" stroke-width="3" stroke-linejoin="round">
+    <polygon points="150,285 245,285 273.5,256.5 178.5,256.5" fill="#ffb74d"/>
+    <polygon points="245,285 273.5,256.5 273.5,351.5 245,380" fill="#ffcc80" opacity="0.8"/>
+    <rect x="150" y="285" width="95" height="95" fill="#ffcc80"/>
+  </g>
+  <path d="M 197.5 285 V 318.25" stroke="#ffb74d" stroke-width="10"/>
+  <g stroke="#2b2b2b" stroke-width="3" stroke-linejoin="round">
+    <polygon points="262,285 357,285 385.5,256.5 290.5,256.5" fill="#ffb74d"/>
+    <polygon points="357,285 385.5,256.5 385.5,351.5 357,380" fill="#ffe0b2" opacity="0.8"/>
+    <rect x="262" y="285" width="95" height="95" fill="#ffe0b2"/>
+  </g>
+  <path d="M 309.5 285 V 318.25" stroke="#ffb74d" stroke-width="10"/>
+  <g stroke="#2b2b2b" stroke-width="3" stroke-linejoin="round">
+    <polygon points="206,178 301,178 329.5,149.5 234.5,149.5" fill="#ffb74d"/>
+    <polygon points="301,178 329.5,149.5 329.5,244.5 301,273" fill="#ffffff" opacity="0.8"/>
+    <rect x="206" y="178" width="95" height="95" fill="#ffffff"/>
+  </g>
+  <path d="M 253.5 178 V 211.25" stroke="#ffb74d" stroke-width="10"/>
+  <!-- A small list: which packages are installed -->
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="380,200 390,210 406,192" fill="none" stroke="#ffffff" stroke-width="7"/>
+    <polyline points="380,240 390,250 406,232" fill="none" stroke="#ffffff" stroke-width="7"/>
+  </g>
+
+  <!-- Name of the package -->
+  <text x="259.3" y="478" text-anchor="middle"
+        font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-weight="bold"
+        font-size="65" fill="#ffffff">mauricer</text>
+</svg>
